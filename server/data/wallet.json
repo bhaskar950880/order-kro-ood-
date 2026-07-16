@@ -1,0 +1,26 @@
+{
+  "balance": 1350,
+  "transactions": [
+    {
+      "id": "tx_y2n7vnaux",
+      "amount": 1250,
+      "type": "CREDIT",
+      "description": "Welcome Offer Cashback added",
+      "date": "2026-07-12T16:14:38.065Z"
+    },
+    {
+      "id": "tx_wbu5tqqwp",
+      "amount": 100,
+      "type": "CREDIT",
+      "description": "Added money to wallet via UPI",
+      "date": "2026-07-12T16:17:19.562Z"
+    },
+    {
+      "id": "tx_f5r2bohti",
+      "amount": 118,
+      "type": "DEBIT",
+      "description": "Ordered food from Burger King via Paytm UPI",
+      "date": "2026-07-12T16:21:54.079Z"
+    }
+  ]
+}

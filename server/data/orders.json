@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ORD877436",
+    "restaurantId": 2,
+    "restaurantName": "Burger King",
+    "items": [
+      {
+        "id": 204,
+        "name": "King Fries (Large)",
+        "price": 119,
+        "description": "Thick-cut golden French fries seasoned with salt.",
+        "isVeg": true,
+        "rating": 4.4,
+        "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80",
+        "qty": 1,
+        "restaurantId": 2,
+        "restaurantName": "Burger King"
+      },
+      {
+        "id": 201,
+        "name": "Crispy Veg Burger",
+        "price": 99,
+        "description": "Crispy patty, lettuce, mayo, and toasted sesame buns.",
+        "isVeg": true,
+        "rating": 4.1,
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80",
+        "qty": 1,
+        "restaurantId": 2,
+        "restaurantName": "Burger King"
+      }
+    ],
+    "totalAmount": 118,
+    "promoApplied": "PAYTM50",
+    "discount": 100,
+    "status": "PLACED",
+    "createdAt": "2026-07-12T16:21:41.942Z",
+    "deliveryTimeline": {
+      "placed": "2026-07-12T16:21:54.080Z",
+      "preparing": null,
+      "outForDelivery": null,
+      "delivered": null
+    }
+  },
+  {
+    "id": "ORD423962",
+    "restaurantId": 1,
+    "restaurantName": "Bikanervala",
+    "items": [
+      {
+        "id": 102,
+        "name": "Paneer Butter Masala",
+        "price": 280,
+        "description": "Rich and creamy dish of paneer in a tomato, butter, and cashew sauce.",
+        "isVeg": true,
+        "rating": 4.5,
+        "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=400&q=80",
+        "qty": 1,
+        "restaurantId": 1,
+        "restaurantName": "Bikanervala"
+      }
+    ],
+    "totalAmount": 280,
+    "promoApplied": null,
+    "discount": 0,
+    "userId": "usr_982341",
+    "status": "CANCELLED",
+    "createdAt": "2026-07-12T16:28:20.450Z",
+    "deliveryTimeline": {
+      "placed": "2026-07-12T16:28:40.578Z",
+      "preparing": null,
+      "outForDelivery": null,
+      "delivered": null,
+      "cancelled": "2026-07-12T16:31:58.644Z"
+    }
+  }
+]

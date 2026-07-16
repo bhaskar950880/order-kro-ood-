@@ -1,0 +1,39 @@
+[
+  {
+    "id": "usr_982341",
+    "name": "Abhishek Sharma",
+    "email": "user@gmail.com",
+    "password": "password",
+    "walletBalance": 2280,
+    "walletTransactions": [
+      {
+        "id": "tx_welcome",
+        "amount": 1500,
+        "type": "CREDIT",
+        "description": "Sign-up Promo Balance",
+        "date": "2026-07-12T12:00:00.000Z"
+      },
+      {
+        "id": "tx_eh4sqnl7z",
+        "amount": 280,
+        "type": "DEBIT",
+        "description": "Ordered food from Bikanervala via PhonePe UPI",
+        "date": "2026-07-12T16:28:40.578Z"
+      },
+      {
+        "id": "tx_1juuywdvt",
+        "amount": 280,
+        "type": "CREDIT",
+        "description": "Refund for Cancelled Order #ORD423962",
+        "date": "2026-07-12T16:31:58.645Z"
+      },
+      {
+        "id": "tx_9fxq0hjfu",
+        "amount": 500,
+        "type": "CREDIT",
+        "description": "Added money to wallet via UPI",
+        "date": "2026-07-12T16:33:27.275Z"
+      }
+    ]
+  }
+]
